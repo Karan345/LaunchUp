@@ -16,4 +16,4 @@ mathjax-support = true
 enable = true
 limit-results = 30
 teaser-word-count = 30
-use-boolean-search = true
+use-boolean-and = true
