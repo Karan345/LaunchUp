@@ -1,0 +1,14 @@
+# Generated mdBook output (built fresh by GitHub Actions and local mdbook build)
+Knowledge/book/
+
+# Local Windows mdBook binary (never overwrite or commit user's local setup)
+mdbook.exe
+**/mdbook.exe
+
+# Compiler & editor artifacts
+*.o
+*.out
+*.exe
+target/
+__pycache__/
+.DS_Store
