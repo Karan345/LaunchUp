@@ -22,6 +22,8 @@ When you picture *how bytes sit in RAM* before writing a single line of code, yo
 
 Consider a tiny record holding three fields: a 1-byte `tag`, an 8-byte `key`, and a 1-byte `flags` byte—only **10 bytes of actual payload**.
 
+![Struct Padding Layout: 24-byte C++ vs. 16-byte Packed Rust](../assets/struct_padding_layout.svg)
+
 ```text
 Naive Declaration Order (C++ default & Rust #[repr(C)]) — 24 bytes total:
 +-----+---------------------+-----------------------+-------+---------------------+

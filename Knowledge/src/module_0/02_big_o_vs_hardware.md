@@ -46,7 +46,9 @@ For 4-byte integers (\\( s = 4 \\)), jumping across cache lines touches up to \\
 Both C++ `std::vector<int32_t>` and Rust `Vec<i32>` store a flattened `ROWS × COLS` matrix in **row-major order**: `(r, c)` lives at index `r * COLS + c`.
 
 - **Row-major traversal** steps by `+4` bytes (`sizeof(int32_t)`) → **16 elements per 64-byte cache line**.
-- **Column-major traversal** steps by `+COLS * 4` bytes (`4096` bytes for `COLS = 1024`) → **every single read crosses into a different 64-byte cache line** (64 cache lines away!), wasting 60 of every 64 bytes fetched.
+- **Column-major traversal** steps by `+COLS * 4` bytes (`2048` bytes for `COLS = 512`) → **every single read jumps 32 cache lines ahead**, wasting 60 of every 64 bytes fetched.
+
+![64-Byte Cache Line Spatial Locality: Row-Major vs. Column-Major](../assets/cache_line_locality.svg)
 
 ### C++20 (Stride & Locality Verification)
 

@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 240" width="100%" role="img" aria-label="64-byte cache line spatial locality comparison: row-major vs column-major access">
+  <rect width="760" height="240" rx="10" fill="#0f172a" stroke="#334155" stroke-width="1.5"/>
+  <text x="24" y="34" fill="#f8fafc" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15" font-weight="700">64-Byte Cache Line: Row-Major (Stride 4B) vs. Column-Major (Stride 2048B)</text>
+
+  <!-- Sequential Row-Major -->
+  <text x="24" y="66" fill="#34d399" font-family="ui-monospace, monospace" font-size="12" font-weight="700">Row-Major Scan: 1 cache-line fetch serves 16 consecutive i32 reads (100% utilization)</text>
+  <rect x="24" y="76" width="712" height="44" rx="6" fill="#064e3b" stroke="#34d399" stroke-width="1.5"/>
+  <!-- 16 cells across 712px (~44.5px each) -->
+  <g font-family="ui-monospace, monospace" font-size="10" fill="#ecfdf5" text-anchor="middle">
+    <line x1="68.5" y1="76" x2="68.5" y2="120" stroke="#10b981" stroke-opacity="0.6"/>
+    <line x1="113" y1="76" x2="113" y2="120" stroke="#10b981" stroke-opacity="0.6"/>
+    <line x1="157.5" y1="76" x2="157.5" y2="120" stroke="#10b981" stroke-opacity="0.6"/>
+    <line x1="202" y1="76" x2="202" y2="120" stroke="#10b981" stroke-opacity="0.6"/>
+    <line x1="246.5" y1="76" x2="246.5" y2="120" stroke="#10b981" stroke-opacity="0.6"/>
+    <line x1="291" y1="76" x2="291" y2="120" stroke="#10b981" stroke-opacity="0.6"/>
+    <line x1="335.5" y1="76" x2="335.5" y2="120" stroke="#10b981" stroke-opacity="0.6"/>
+    <line x1="380" y1="76" x2="380" y2="120" stroke="#10b981" stroke-opacity="0.6"/>
+    <line x1="424.5" y1="76" x2="424.5" y2="120" stroke="#10b981" stroke-opacity="0.6"/>
+    <line x1="469" y1="76" x2="469" y2="120" stroke="#10b981" stroke-opacity="0.6"/>
+    <line x1="513.5" y1="76" x2="513.5" y2="120" stroke="#10b981" stroke-opacity="0.6"/>
+    <line x1="558" y1="76" x2="558" y2="120" stroke="#10b981" stroke-opacity="0.6"/>
+    <line x1="602.5" y1="76" x2="602.5" y2="120" stroke="#10b981" stroke-opacity="0.6"/>
+    <line x1="647" y1="76" x2="647" y2="120" stroke="#10b981" stroke-opacity="0.6"/>
+    <line x1="691.5" y1="76" x2="691.5" y2="120" stroke="#10b981" stroke-opacity="0.6"/>
+    <text x="46" y="102">[0]</text><text x="91" y="102">[1]</text><text x="135" y="102">[2]</text><text x="180" y="102">[3]</text>
+    <text x="224" y="102">[4]</text><text x="269" y="102">[5]</text><text x="313" y="102">[6]</text><text x="358" y="102">[7]</text>
+    <text x="402" y="102">[8]</text><text x="447" y="102">[9]</text><text x="491" y="102">[10]</text><text x="536" y="102">[11]</text>
+    <text x="580" y="102">[12]</text><text x="625" y="102">[13]</text><text x="669" y="102">[14]</text><text x="714" y="102">[15]</text>
+  </g>
+
+  <!-- Strided Column-Major -->
+  <text x="24" y="152" fill="#fb7185" font-family="ui-monospace, monospace" font-size="12" font-weight="700">Column-Major Scan: 3 cold cache-line fetches for just 3 i32 reads (6.25% utilization)</text>
+
+  <!-- Line 0 -->
+  <rect x="24" y="164" width="218" height="44" rx="5" fill="#1e293b" stroke="#475569" stroke-width="1.5"/>
+  <rect x="24" y="164" width="38" height="44" rx="5" fill="#e11d48" stroke="#fda4af" stroke-width="1.5"/>
+  <text x="43" y="190" text-anchor="middle" fill="#fff1f2" font-family="ui-monospace, monospace" font-size="10" font-weight="700">r0,c0</text>
+  <text x="150" y="190" text-anchor="middle" fill="#64748b" font-family="ui-monospace, monospace" font-size="10">60B unused</text>
+
+  <!-- Arrow 1 -->
+  <text x="256" y="190" text-anchor="middle" fill="#fb7185" font-family="ui-monospace, monospace" font-size="11">→</text>
+
+  <!-- Line 32 -->
+  <rect x="271" y="164" width="218" height="44" rx="5" fill="#1e293b" stroke="#475569" stroke-width="1.5"/>
+  <rect x="271" y="164" width="38" height="44" rx="5" fill="#e11d48" stroke="#fda4af" stroke-width="1.5"/>
+  <text x="290" y="190" text-anchor="middle" fill="#fff1f2" font-family="ui-monospace, monospace" font-size="10" font-weight="700">r1,c0</text>
+  <text x="397" y="190" text-anchor="middle" fill="#64748b" font-family="ui-monospace, monospace" font-size="10">60B unused</text>
+
+  <!-- Arrow 2 -->
+  <text x="503" y="190" text-anchor="middle" fill="#fb7185" font-family="ui-monospace, monospace" font-size="11">→</text>
+
+  <!-- Line 64 -->
+  <rect x="518" y="164" width="218" height="44" rx="5" fill="#1e293b" stroke="#475569" stroke-width="1.5"/>
+  <rect x="518" y="164" width="38" height="44" rx="5" fill="#e11d48" stroke="#fda4af" stroke-width="1.5"/>
+  <text x="537" y="190" text-anchor="middle" fill="#fff1f2" font-family="ui-monospace, monospace" font-size="10" font-weight="700">r2,c0</text>
+  <text x="644" y="190" text-anchor="middle" fill="#64748b" font-family="ui-monospace, monospace" font-size="10">60B unused</text>
+
+  <text x="133" y="224" text-anchor="middle" fill="#94a3b8" font-family="ui-monospace, monospace" font-size="10">Cache Line #0 (+0B)</text>
+  <text x="380" y="224" text-anchor="middle" fill="#94a3b8" font-family="ui-monospace, monospace" font-size="10">Cache Line #32 (+2048B)</text>
+  <text x="627" y="224" text-anchor="middle" fill="#94a3b8" font-family="ui-monospace, monospace" font-size="10">Cache Line #64 (+4096B)</text>
+</svg>

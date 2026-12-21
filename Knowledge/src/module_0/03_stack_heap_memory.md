@@ -21,6 +21,8 @@ Every running thread owns a contiguous **stack** (typically 1–8 MB) and shares
 
 Consider moving ownership of a single heap-allocated 64-bit integer (`42`) from variable `a` to variable `b`, and then creating a reference/borrow `r` to `b`:
 
+![Stack to Heap Ownership Move and Zero-Copy Borrow](../assets/stack_heap_ownership.svg)
+
 ```text
 BEFORE MOVE                                  AFTER MOVE (b takes ownership; r borrows b)
 Stack Frame              Heap                Stack Frame                  Heap
