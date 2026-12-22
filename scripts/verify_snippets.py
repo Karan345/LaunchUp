@@ -39,7 +39,7 @@ def verify_cpp(code: str, tmpdir: pathlib.Path, idx: int, run_bin: bool) -> None
     out = tmpdir / f"snippet_{idx}_cpp"
     src.write_text(code, encoding="utf-8")
     subprocess.run(
-        ["g++", "-std=c++20", "-O2", "-Wall", "-Wextra", str(src), "-o", str(out)],
+        ["g++", "-std=c++20", "-O2", "-Wall", "-Wextra", "-Werror", str(src), "-o", str(out)],
         check=True,
         capture_output=True,
         text=True,
@@ -53,7 +53,7 @@ def verify_rust(code: str, tmpdir: pathlib.Path, idx: int, run_bin: bool) -> Non
     out = tmpdir / f"snippet_{idx}_rs"
     src.write_text(code, encoding="utf-8")
     subprocess.run(
-        ["rustc", "-O", str(src), "-o", str(out)],
+        ["rustc", "-O", "-D", "warnings", str(src), "-o", str(out)],
         check=True,
         capture_output=True,
         text=True,
