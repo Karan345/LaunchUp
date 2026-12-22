@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 300" width="100%" role="img" aria-label="Hash table memory layout: separate chaining pointer chasing vs open addressing linear probing in a single cache line">
+  <defs>
+    <marker id="arrRed" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#fb7185"/>
+    </marker>
+    <marker id="arrTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#34d399"/>
+    </marker>
+  </defs>
+
+  <rect width="760" height="300" rx="10" fill="#0f172a" stroke="#334155" stroke-width="1.5"/>
+  <text x="24" y="34" fill="#f8fafc" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15" font-weight="700">Hash Table Collisions: Separate Chaining vs. Flat Open Addressing</text>
+
+  <!-- Top: Separate Chaining -->
+  <text x="24" y="64" fill="#fb7185" font-family="ui-monospace, monospace" font-size="12" font-weight="700">Separate Chaining (std::unordered_map): bucket ptr → scattered heap nodes (cold misses)</text>
+
+  <!-- Bucket array -->
+  <rect x="24" y="76" width="100" height="46" rx="5" fill="#1e293b" stroke="#64748b" stroke-width="1.5"/>
+  <text x="74" y="96" text-anchor="middle" fill="#94a3b8" font-family="ui-monospace, monospace" font-size="10">bucket[3]</text>
+  <text x="74" y="112" text-anchor="middle" fill="#fb7185" font-family="ui-monospace, monospace" font-size="10">0x...4a10</text>
+
+  <path d="M 124 99 L 170 99" stroke="#fb7185" stroke-width="2" fill="none" marker-end="url(#arrRed)"/>
+
+  <!-- Node 1 -->
+  <rect x="176" y="76" width="160" height="46" rx="5" fill="#291d28" stroke="#f43f5e" stroke-width="1.5"/>
+  <text x="256" y="96" text-anchor="middle" fill="#fda4af" font-family="ui-monospace, monospace" font-size="10">Heap Node A (~32–48B)</text>
+  <text x="256" y="112" text-anchor="middle" fill="#fff1f2" font-family="ui-monospace, monospace" font-size="11" font-weight="700">k=19, v=1 | next</text>
+
+  <path d="M 336 99 L 382 99" stroke="#fb7185" stroke-width="2" fill="none" marker-end="url(#arrRed)"/>
+
+  <!-- Node 2 -->
+  <rect x="388" y="76" width="160" height="46" rx="5" fill="#291d28" stroke="#f43f5e" stroke-width="1.5"/>
+  <text x="468" y="96" text-anchor="middle" fill="#fda4af" font-family="ui-monospace, monospace" font-size="10">Heap Node B (cold line)</text>
+  <text x="468" y="112" text-anchor="middle" fill="#fff1f2" font-family="ui-monospace, monospace" font-size="11" font-weight="700">k=35, v=2 | next</text>
+
+  <path d="M 548 99 L 594 99" stroke="#fb7185" stroke-width="2" fill="none" marker-end="url(#arrRed)"/>
+
+  <!-- Node 3 -->
+  <rect x="600" y="76" width="136" height="46" rx="5" fill="#291d28" stroke="#f43f5e" stroke-width="1.5"/>
+  <text x="668" y="96" text-anchor="middle" fill="#fda4af" font-family="ui-monospace, monospace" font-size="10">Heap Node C</text>
+  <text x="668" y="112" text-anchor="middle" fill="#fff1f2" font-family="ui-monospace, monospace" font-size="11" font-weight="700">k=51, v=3 | null</text>
+
+  <!-- Divider -->
+  <line x1="24" y1="146" x2="736" y2="146" stroke="#334155" stroke-width="1"/>
+
+  <!-- Bottom: Open Addressing Linear Probing -->
+  <text x="24" y="174" fill="#34d399" font-family="ui-monospace, monospace" font-size="12" font-weight="700">Flat Open Addressing (12B/slot): linear probe scans slots [3 → 4 → 5] in ONE 64B cache line!</text>
+
+  <!-- 5 slots x 140px = 700px inside 1 cache line highlight -->
+  <rect x="24" y="188" width="712" height="68" rx="7" fill="#0b1f1c" stroke="#10b981" stroke-dasharray="5 3" stroke-width="1.5"/>
+
+  <!-- Slot 2: Empty -->
+  <rect x="34" y="198" width="128" height="48" rx="4" fill="#1e293b" stroke="#475569"/>
+  <text x="98" y="216" text-anchor="middle" fill="#64748b" font-family="ui-monospace, monospace" font-size="10">slot[2]</text>
+  <text x="98" y="234" text-anchor="middle" fill="#64748b" font-family="ui-monospace, monospace" font-size="11">Empty</text>
+
+  <!-- Slot 3: Occupied k=19 -->
+  <rect x="172" y="198" width="128" height="48" rx="4" fill="#064e3b" stroke="#34d399" stroke-width="1.5"/>
+  <text x="236" y="216" text-anchor="middle" fill="#6ee7b7" font-family="ui-monospace, monospace" font-size="10">slot[3] (hash=3)</text>
+  <text x="236" y="234" text-anchor="middle" fill="#ecfdf5" font-family="ui-monospace, monospace" font-size="11" font-weight="700">k=19, v=1</text>
+
+  <!-- Slot 4: Tombstone (deleted k=35) -->
+  <rect x="310" y="198" width="128" height="48" rx="4" fill="#451a03" stroke="#f59e0b" stroke-dasharray="4 2" stroke-width="1.5"/>
+  <text x="374" y="216" text-anchor="middle" fill="#fcd34d" font-family="ui-monospace, monospace" font-size="10">slot[4] (deleted)</text>
+  <text x="374" y="234" text-anchor="middle" fill="#fef3c7" font-family="ui-monospace, monospace" font-size="11" font-weight="700">TOMBSTONE</text>
+
+  <!-- Slot 5: Occupied k=51 (target found!) -->
+  <rect x="448" y="198" width="128" height="48" rx="4" fill="#0c4a6e" stroke="#38bdf8" stroke-width="2"/>
+  <text x="512" y="216" text-anchor="middle" fill="#7dd3fc" font-family="ui-monospace, monospace" font-size="10">slot[5] (hit!)</text>
+  <text x="512" y="234" text-anchor="middle" fill="#f0f9ff" font-family="ui-monospace, monospace" font-size="11" font-weight="700">k=51, v=3</text>
+
+  <!-- Slot 6: Empty -->
+  <rect x="586" y="198" width="140" height="48" rx="4" fill="#1e293b" stroke="#475569"/>
+  <text x="656" y="216" text-anchor="middle" fill="#64748b" font-family="ui-monospace, monospace" font-size="10">slot[6]</text>
+  <text x="656" y="234" text-anchor="middle" fill="#64748b" font-family="ui-monospace, monospace" font-size="11">Empty (stop)</text>
+
+  <!-- Probe jump arcs -->
+  <path d="M 236 246 C 236 274, 374 274, 374 248" stroke="#34d399" stroke-width="1.8" fill="none" marker-end="url(#arrTeal)"/>
+  <path d="M 374 246 C 374 274, 512 274, 512 248" stroke="#34d399" stroke-width="1.8" fill="none" marker-end="url(#arrTeal)"/>
+
+  <text x="380" y="288" text-anchor="middle" fill="#6ee7b7" font-family="ui-monospace, monospace" font-size="10">Lookup(51) starts at slot[3], skips TOMBSTONE at slot[4], hits slot[5] — all within 60 bytes (1 L1 cache line)!</text>
+</svg>

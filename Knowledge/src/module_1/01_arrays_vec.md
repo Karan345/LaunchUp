@@ -42,6 +42,8 @@ For \\( n \\) pushes starting from capacity \\( 1 \\) with doubling growth (\\( 
 
 ## C++20 vs. Rust Memory Comparison
 
+> **Predict Before You Read**: Pushing 32 `i32` values into an empty `std::vector<int32_t>` triggers **6** heap reallocations (`0→1→2→4→8→16→32`). How many heap reallocations does Rust's `Vec<i32>` trigger for the exact same 32 pushes—and why?
+
 Both programs below verify three hardware guarantees:
 1. Exact **24-byte stack footprint** (`sizeof == 24`).
 2. **Reallocation pointer movement**: without pre-allocation, `data()` / `as_ptr()` moves to new heap addresses as capacity grows.
@@ -149,3 +151,8 @@ fn main() {
 ## Key Takeaway
 
 Reach for `std::vector` / `Vec` **first**—even when a textbook suggests a linked list or tree. Whenever you know an upper bound on \\( n \\) ahead of time, call `reserve(n)` / `Vec::with_capacity(n)` to collapse \\( O(\log n) \\) reallocations and element copies down to **one single allocation**.
+
+## Where This Shows Up in Real Systems
+
+- **Columnar databases & analytics engines (DuckDB, Apache Arrow)**: store millions of values in contiguous typed arrays so SIMD instructions (`AVX2`/`NEON`) scan 8–16 integers per clock cycle.
+- **Game engines & ECS (Entity Component Systems)**: pack active component arrays contiguously (`Vec<Transform>`, `Vec<Velocity>`) so frame updates saturate L1/L2 bandwidth instead of chasing object pointers.
