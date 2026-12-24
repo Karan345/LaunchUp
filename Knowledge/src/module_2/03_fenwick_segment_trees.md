@@ -11,7 +11,7 @@ A naive prefix-sum array answers `sum(l..r)` in \\( O(1) \\) but pays \\( O(N) \
 Each slot `bit[i]` stores the sum of the trailing power-of-two range ending at `i` whose length equals `i`'s **lowest set bit** (`lsb`):
 
 \\[
-\text{lsb}(i) = i \mathbin{\&} (-i), \qquad \text{bit}[i] = \sum_{k = i - \text{lsb}(i) + 1}^{i} a[k]
+\text{lsb}(i) = i \mathbin{\\&} (-i), \qquad \text{bit}[i] = \sum_{k = i - \text{lsb}(i) + 1}^{i} a[k]
 \\]
 
 - **Point update (`add(i, delta)`)** climbs to every covering range by adding the lowest set bit: `i += i & -i` (at most \\( \lfloor \log_2 N \rfloor + 1 \\) array writes).

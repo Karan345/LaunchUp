@@ -23,4 +23,4 @@
 
 ---
 
-[Theme, Code & MathJax Verification](./theme_verification.md)
+[v0.1 Memory Cheat Sheet & Retrospective](./retrospective.md)
