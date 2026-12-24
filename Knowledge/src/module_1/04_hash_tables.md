@@ -20,7 +20,7 @@ When two keys hash to the same bucket index `h(k) & (cap - 1)`, a hash table mus
 Let \\( \lambda = n / m \\) be the **load factor** (occupied entries \\( n \\) divided by total slots \\( m \\)). Under linear probing with a uniform hash function, Knuth's classic analysis gives the expected probe count:
 
 \\[
-E[\text{probes}_{\text{hit}}] \approx \frac{1}{2}\left(1 + \frac{1}{1 - \lambda}\right), \qquad E[\text{probes}_{\text{miss}}] \approx \frac{1}{2}\left(1 + \frac{1}{(1 - \lambda)^2}\right)
+E[\text{probes}\_{\text{hit}}] \approx \frac{1}{2}\left(1 + \frac{1}{1 - \lambda}\right), \qquad E[\text{probes}\_{\text{miss}}] \approx \frac{1}{2}\left(1 + \frac{1}{(1 - \lambda)^2}\right)
 \\]
 
 | Load Factor \\( \lambda \\) | Avg. Hit Probes | Avg. Miss Probes | Hardware Behavior |

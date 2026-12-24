@@ -1,5 +1,6 @@
 [book]
-title = "DSA_Travels"
+title = "DSA Knowledge Hub: Abstract Logic & Memory"
+description = "Hardware-first, dual-language (C++20 / Rust) Data Structures & Algorithms handbook focused on memory layout, cache lines, and zero-pointer structures."
 authors = ["KT"]
 language = "en"
 src = "src"
@@ -11,6 +12,7 @@ build-dir = "book"
 default-theme = "navy"
 preferred-dark-theme = "navy"
 mathjax-support = true
+git-repository-url = "https://github.com/Karan345/LaunchUp"
 
 [output.html.search]
 enable = true

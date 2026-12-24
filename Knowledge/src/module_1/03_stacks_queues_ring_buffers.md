@@ -21,13 +21,13 @@ For an arbitrary capacity \\( C \\), wrapping an index requires integer division
 When we restrict capacity to a power of two (\\( C = 2^k \\), enforced at compile time!), modulo reduces to a **single-cycle bitwise AND** with `MASK = C - 1`:
 
 \\[
-(i + 1) \bmod 2^k \equiv (i + 1) \mathbin{\&} (2^k - 1)
+(i + 1) \bmod 2^k \equiv (i + 1) \mathbin{\\&} (2^k - 1)
 \\]
 
 And the next write slot (`tail`) is computed directly from `head` and `len`:
 
 \\[
-\text{tail} = (\text{head} + \text{len}) \mathbin{\&} (C - 1)
+\text{tail} = (\text{head} + \text{len}) \mathbin{\\&} (C - 1)
 \\]
 
 Tracking `(head, len)` instead of `(head, tail)` also avoids the classic ambiguity between "empty" (`head == tail`) and "full" (`head == tail`), allowing us to use **100% of all \\( C \\) slots** without wasting a sentinel slot!
