@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 320" width="100%" role="img" aria-label="Disjoint Set Union path compression mapped onto a single flat negative-size i32 array">
+  <defs>
+    <marker id="arrDsuBlue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#38bdf8"/>
+    </marker>
+    <marker id="arrDsuGreen" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#34d399"/>
+    </marker>
+    <marker id="arrDsuAmber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#f59e0b"/>
+    </marker>
+  </defs>
+
+  <rect width="760" height="320" rx="10" fill="#0f172a" stroke="#334155" stroke-width="1.5"/>
+  <text x="24" y="32" fill="#f8fafc" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15" font-weight="700">Disjoint Set Union: Path Compression &amp; Single-Array Negative-Size Layout</text>
+
+  <!-- Left Panel: Before Path Compression -->
+  <rect x="24" y="48" width="290" height="150" rx="8" fill="#1e293b" stroke="#475569" stroke-width="1.2"/>
+  <text x="169" y="68" text-anchor="middle" fill="#fda4af" font-family="ui-monospace, monospace" font-size="11" font-weight="700">BEFORE find(5): Chain Depth = 3</text>
+
+  <!-- Chain: 5 -> 3 -> 1 -> 0 -->
+  <path d="M 102 174 L 138 144" stroke="#fb7185" stroke-width="2" fill="none" marker-end="url(#arrDsuAmber)"/>
+  <path d="M 152 130 L 188 102" stroke="#fb7185" stroke-width="2" fill="none" marker-end="url(#arrDsuAmber)"/>
+  <path d="M 202 90 L 238 90" stroke="#fb7185" stroke-width="2" fill="none" marker-end="url(#arrDsuAmber)"/>
+
+  <g font-family="ui-monospace, monospace" text-anchor="middle">
+    <circle cx="90" cy="180" r="15" fill="#312e81" stroke="#818cf8" stroke-width="1.8"/>
+    <text x="90" y="185" fill="#e0e7ff" font-size="12" font-weight="700">5</text>
+
+    <circle cx="145" cy="136" r="15" fill="#312e81" stroke="#818cf8" stroke-width="1.8"/>
+    <text x="145" y="141" fill="#e0e7ff" font-size="12" font-weight="700">3</text>
+
+    <circle cx="195" cy="90" r="15" fill="#312e81" stroke="#818cf8" stroke-width="1.8"/>
+    <text x="195" y="95" fill="#e0e7ff" font-size="12" font-weight="700">1</text>
+
+    <circle cx="256" cy="90" r="17" fill="#064e3b" stroke="#34d399" stroke-width="2"/>
+    <text x="256" y="95" fill="#ecfdf5" font-size="13" font-weight="700">0</text>
+    <text x="256" y="120" fill="#6ee7b7" font-size="10">root (-4)</text>
+  </g>
+
+  <!-- Center Arrow -->
+  <path d="M 326 123 L 404 123" stroke="#f59e0b" stroke-width="2.5" fill="none" marker-end="url(#arrDsuAmber)"/>
+  <text x="365" y="112" text-anchor="middle" fill="#fbbf24" font-family="ui-monospace, monospace" font-size="11" font-weight="700">find(5)</text>
+  <text x="365" y="140" text-anchor="middle" fill="#94a3b8" font-family="ui-monospace, monospace" font-size="9">path compression</text>
+
+  <!-- Right Panel: After Path Compression -->
+  <rect x="416" y="48" width="320" height="150" rx="8" fill="#1e293b" stroke="#34d399" stroke-width="1.2"/>
+  <text x="576" y="68" text-anchor="middle" fill="#6ee7b7" font-family="ui-monospace, monospace" font-size="11" font-weight="700">AFTER find(5): Flat Star (Depth = 1!)</text>
+
+  <!-- Star edges directly to 0 -->
+  <path d="M 480 156 L 548 104" stroke="#34d399" stroke-width="2" fill="none" marker-end="url(#arrDsuGreen)"/>
+  <path d="M 556 156 L 556 112" stroke="#34d399" stroke-width="2" fill="none" marker-end="url(#arrDsuGreen)"/>
+  <path d="M 632 156 L 566 104" stroke="#34d399" stroke-width="2" fill="none" marker-end="url(#arrDsuGreen)"/>
+
+  <g font-family="ui-monospace, monospace" text-anchor="middle">
+    <circle cx="556" cy="92" r="17" fill="#064e3b" stroke="#34d399" stroke-width="2"/>
+    <text x="556" y="97" fill="#ecfdf5" font-size="13" font-weight="700">0</text>
+    <text x="602" y="96" fill="#6ee7b7" font-size="10">root (-4)</text>
+
+    <circle cx="474" cy="168" r="15" fill="#0c4a6e" stroke="#38bdf8" stroke-width="1.8"/>
+    <text x="474" y="173" fill="#e0f2fe" font-size="12" font-weight="700">1</text>
+
+    <circle cx="556" cy="168" r="15" fill="#0c4a6e" stroke="#38bdf8" stroke-width="1.8"/>
+    <text x="556" y="173" fill="#e0f2fe" font-size="12" font-weight="700">3</text>
+
+    <circle cx="638" cy="168" r="15" fill="#0c4a6e" stroke="#38bdf8" stroke-width="1.8"/>
+    <text x="638" y="173" fill="#e0f2fe" font-size="12" font-weight="700">5</text>
+
+    <!-- Second component (2 & 4) -->
+    <circle cx="696" cy="96" r="15" fill="#064e3b" stroke="#34d399" stroke-width="1.8"/>
+    <text x="696" y="101" fill="#ecfdf5" font-size="12" font-weight="700">2</text>
+    <circle cx="696" cy="168" r="15" fill="#0c4a6e" stroke="#38bdf8" stroke-width="1.8"/>
+    <text x="696" y="173" fill="#e0f2fe" font-size="12" font-weight="700">4</text>
+    <path d="M 696 152 L 696 114" stroke="#34d399" stroke-width="1.8" fill="none" marker-end="url(#arrDsuGreen)"/>
+  </g>
+
+  <!-- Bottom: Single Flat Array Representation -->
+  <text x="24" y="224" fill="#94a3b8" font-family="ui-monospace, monospace" font-size="11" font-weight="700">SINGLE FLAT ARRAY parent_or_size: [i32; 6] = 24 bytes (16 nodes per 64B cache line, 4B/node)</text>
+
+  <!-- 6 slots x 118px = 708px starting at x=26 -->
+  <rect x="26" y="234" width="118" height="50" rx="5" fill="#064e3b" stroke="#34d399" stroke-width="2"/>
+  <rect x="144" y="234" width="118" height="50" rx="5" fill="#0c4a6e" stroke="#38bdf8" stroke-width="1.5"/>
+  <rect x="262" y="234" width="118" height="50" rx="5" fill="#064e3b" stroke="#34d399" stroke-width="2"/>
+  <rect x="380" y="234" width="118" height="50" rx="5" fill="#0c4a6e" stroke="#38bdf8" stroke-width="1.5"/>
+  <rect x="498" y="234" width="118" height="50" rx="5" fill="#0c4a6e" stroke="#38bdf8" stroke-width="1.5"/>
+  <rect x="616" y="234" width="118" height="50" rx="5" fill="#0c4a6e" stroke="#38bdf8" stroke-width="1.5"/>
+
+  <g font-family="ui-monospace, monospace" text-anchor="middle">
+    <text x="85" y="251" fill="#6ee7b7" font-size="10">[0] ROOT</text>
+    <text x="85" y="272" fill="#ecfdf5" font-size="15" font-weight="700">-4</text>
+
+    <text x="203" y="251" fill="#7dd3fc" font-size="10">[1] parent</text>
+    <text x="203" y="272" fill="#f0f9ff" font-size="15" font-weight="700">0</text>
+
+    <text x="321" y="251" fill="#6ee7b7" font-size="10">[2] ROOT</text>
+    <text x="321" y="272" fill="#ecfdf5" font-size="15" font-weight="700">-2</text>
+
+    <text x="439" y="251" fill="#7dd3fc" font-size="10">[3] parent</text>
+    <text x="439" y="272" fill="#f0f9ff" font-size="15" font-weight="700">0</text>
+
+    <text x="557" y="251" fill="#7dd3fc" font-size="10">[4] parent</text>
+    <text x="557" y="272" fill="#f0f9ff" font-size="15" font-weight="700">2</text>
+
+    <text x="675" y="251" fill="#7dd3fc" font-size="10">[5] parent</text>
+    <text x="675" y="272" fill="#f0f9ff" font-size="15" font-weight="700">0</text>
+  </g>
+
+  <text x="380" y="304" text-anchor="middle" fill="#cbd5e1" font-family="ui-monospace, monospace" font-size="10">Negative value = root storing (-component_size)  |  Non-negative value = parent index (0 extra arrays!)</text>
+</svg>
