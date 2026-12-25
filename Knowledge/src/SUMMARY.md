@@ -21,6 +21,19 @@
 - [2.2 Disjoint Set Union (DSU)](./module_2/02_disjoint_set_union.md)
 - [2.3 Fenwick Trees (BIT) & Segment Trees](./module_2/03_fenwick_segment_trees.md)
 
+# Module 3: Semiconductor & Silicon Reality (v0.2)
+
+- [3.1 SRAM, DRAM & HBM: The Silicon Energy Wall](./module_3/01_sram_dram_hbm.md)
+- [3.2 False Sharing, Alignment & Cache Coherency](./module_3/02_false_sharing_cache_coherency.md)
+- [3.3 Branch Prediction, SIMD Lanes & SoA Layout](./module_3/03_branchless_simd_soa.md)
+
+# Module 4: AI Systems Memory & Data Structures (v0.2)
+
+- [4.1 Contiguous Tensors, Strides & Zero-Copy Views](./module_4/01_tensors_strides.md)
+- [4.2 Cache Tiling & FlashAttention Intuition](./module_4/02_tiling_flash_attention.md)
+- [4.3 KV Cache, Ring Buffers & PagedAttention](./module_4/03_kv_cache_paged_attention.md)
+- [4.4 Quantization (`INT8`/`INT4`) & Sparse CSR](./module_4/04_quantization_csr.md)
+
 ---
 
 [v0.1 Memory Cheat Sheet & Retrospective](./retrospective.md)
