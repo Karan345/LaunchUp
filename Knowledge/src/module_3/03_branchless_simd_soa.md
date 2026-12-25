@@ -1,4 +1,4 @@
-# 3.3 Branch Prediction, SIMD Lanes & SoA Layout
+# 3.5 Branch Prediction, SIMD Lanes & SoA Layout
 
 > **v0.2 Module 3** — *Scheduled*
 

@@ -1,4 +1,4 @@
-# 3.2 False Sharing, Alignment & Cache Coherency
+# 3.4 False Sharing, Alignment & Cache Coherency
 
 > **v0.2 Module 3** — *Scheduled Next*
 

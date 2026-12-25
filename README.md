@@ -30,7 +30,7 @@ Every chapter pairs:
 | **Module 0: Foundations** | `v0.1` Published | `0.1` Philosophy & Struct Padding · `0.2` Big O vs. Cache Latency · `0.3` Stack, Heap & Ownership |
 | **Module 1: Linear & Contiguous Memory** | `v0.1` Published | `1.1` Arrays & `Vec`/`std::vector` · `1.2` Linked Lists · `1.3` Ring Buffers · `1.4` Flat Hash Tables |
 | **Module 2: Trees, Heaps & Cache Locality** | `v0.1` Published | `2.1` Implicit Binary Heaps · `2.2` Single-Array DSU · `2.3` Fenwick (BIT) & Iterative Segment Trees |
-| **Module 3: Semiconductor & Silicon Reality** | `v0.2` In Progress | `3.1` SRAM, DRAM & HBM Energy Wall · `3.2` False Sharing & Cache Coherency · `3.3` Branchless Code & SIMD/SoA |
+| **Module 3: Semiconductor Fab & Silicon Reality** | `v0.2` In Progress | `3.1` Crystal Growth (EGS, CZ & FZ) · `3.2` Wafer Processing & Lithography · `3.3` SRAM, DRAM & HBM Energy Wall · `3.4` False Sharing · `3.5` SIMD/SoA |
 | **Module 4: AI Systems Memory & Structures** | `v0.2` Planned | `4.1` Contiguous Tensors & Strides · `4.2` Cache Tiling & FlashAttention · `4.3` KV Cache & PagedAttention · `4.4` Quantization (`INT8`/`INT4`) & Sparse CSR |
 
 ---
