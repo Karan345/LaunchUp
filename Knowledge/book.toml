@@ -12,7 +12,7 @@ build-dir = "book"
 default-theme = "navy"
 preferred-dark-theme = "navy"
 mathjax-support = true
-git-repository-url = "https://github.com/Karan345/LaunchUp"
+git-repository-url = "https://github.com/Karan345/SilicoAbstract"
 
 [output.html.search]
 enable = true

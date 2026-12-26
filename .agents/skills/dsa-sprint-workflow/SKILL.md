@@ -1,10 +1,10 @@
 ---
 name: dsa-sprint-workflow
-description: Specification, Co-Author Mode workflow, dual-language C++/Rust memory-layout standards, v0.2 Silicon-to-AI curriculum, and build/deploy workflow for SilicoAbstract (mdBook hosted in Karan345/LaunchUp).
+description: Specification, Co-Author Mode workflow, dual-language C++/Rust memory-layout standards, v0.2 Silicon-to-AI curriculum, and build/deploy workflow for SilicoAbstract (mdBook hosted in Karan345/SilicoAbstract).
 ---
 # SilicoAbstract — Workflow & Roadmap (`v0.1` + `v0.2`)
 
-This repository (`Karan345/LaunchUp`) hosts **SilicoAbstract** (Semiconductors → Systems DSA → AI Systems) under `Knowledge/`, deployed via GitHub Pages (`.github/workflows/deploy.yml`).
+This repository (`Karan345/SilicoAbstract`) hosts **SilicoAbstract** (Semiconductors → Systems DSA → AI Systems) under `Knowledge/`, deployed via GitHub Pages (`.github/workflows/deploy.yml`).
 
 - **Source specifications**: `DSA_Website / DSA Knowledge Hub — 15-Day Sprint Plan.pdf` (Drive ID: `1jNmc3Oc3GBo-6ju5h2DW76tTlD8JbKlk`) and attached repo `Karan345/sandboxprof` (`CrystalGrowth.md`, `Traansformers.md`, `DSAStacks.md`, `Queues.md`).
 - **Book root**: `Knowledge/` (`Knowledge/book.toml`, `Knowledge/src/SUMMARY.md`, chapters under `Knowledge/src/`, SVGs under `Knowledge/src/assets/`)
@@ -35,7 +35,7 @@ This repository (`Karan345/LaunchUp`) hosts **SilicoAbstract** (Semiconductors �
 
 ## Verification & Build Commands
 
-Run from repository root (`/home/antigravity/Karan345/LaunchUp`):
+Run from repository root (`/home/antigravity/Karan345/SilicoAbstract`):
 
 ```bash
 # Verify every runnable C++20 (-Werror) and Rust (-D warnings) snippet under Knowledge/src/
