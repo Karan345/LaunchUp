@@ -1,11 +1,11 @@
 # SilicoAbstract
 
-[![Deploy SilicoAbstract to GitHub Pages](https://github.com/Karan345/LaunchUp/actions/workflows/deploy.yml/badge.svg)](https://github.com/Karan345/LaunchUp/actions/workflows/deploy.yml)
-[![Release v0.1](https://img.shields.io/github/v/release/Karan345/LaunchUp?color=0284c7)](https://github.com/Karan345/LaunchUp/releases)
+[![Deploy SilicoAbstract to GitHub Pages](https://github.com/Karan345/SilicoAbstract/actions/workflows/deploy.yml/badge.svg)](https://github.com/Karan345/SilicoAbstract/actions/workflows/deploy.yml)
+[![Release v0.1](https://img.shields.io/github/v/release/Karan345/SilicoAbstract?color=0284c7)](https://github.com/Karan345/SilicoAbstract/releases)
 
 A hardware-first, dual-language (**C++20 / Rust**) systems handbook connecting **Semiconductor Fabrication → Memory-Aware Data Structures → Modern AI Systems**—built with `mdBook v0.5.4` and verified on every push with zero-warning CI compilation.
 
-**Live Handbook**: https://karan345.github.io/LaunchUp/
+**Live Handbook**: https://karan345.github.io/SilicoAbstract/
 
 ![Struct Padding Layout Preview](Knowledge/src/assets/struct_padding_layout.svg)
 
