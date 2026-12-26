@@ -20,10 +20,12 @@ This repository (`Karan345/LaunchUp`) hosts **DSA Knowledge Hub: Abstract Logic 
 - **Retrospective**: `Knowledge/src/retrospective.md` (`v0.1` Byte-for-Byte Memory Cheat Sheet)
 
 ## Active `v0.2` Expansion (Silicon → Systems DSA → AI Systems)
-- **Module 3: Semiconductor & Silicon Reality**
-  - `3.1` SRAM, DRAM & HBM: The Silicon Energy Wall (`module_3/01_sram_dram_hbm.md`)
-  - `3.2` False Sharing, Alignment & Cache Coherency (`module_3/02_false_sharing_cache_coherency.md`)
-  - `3.3` Branch Prediction, SIMD Lanes & SoA Layout (`module_3/03_branchless_simd_soa.md`)
+- **Module 3: Semiconductor Fabrication & Silicon Reality**
+  - `3.1` Crystal Growth & Silicon Wafers (EGS, CZ & FZ) (`module_3/00_crystal_growth.md`)
+  - `3.2` Wafer Processing: Oxidation, Lithography, Etching & Doping (`module_3/02_wafer_processing.md`)
+  - `3.3` SRAM, DRAM & HBM: The Silicon Energy Wall (`module_3/01_sram_dram_hbm.md`)
+  - `3.4` False Sharing, Alignment & Cache Coherency (`module_3/02_false_sharing_cache_coherency.md`)
+  - `3.5` Branch Prediction, SIMD Lanes & SoA Layout (`module_3/03_branchless_simd_soa.md`)
 - **Module 4: AI Systems Memory & Data Structures**
   - `4.1` Contiguous Tensors, Strides & Zero-Copy Views (`module_4/01_tensors_strides.md`)
   - `4.2` Cache Tiling & FlashAttention Intuition (`module_4/02_tiling_flash_attention.md`)

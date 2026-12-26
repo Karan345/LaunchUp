@@ -21,11 +21,13 @@
 - [2.2 Disjoint Set Union (DSU)](./module_2/02_disjoint_set_union.md)
 - [2.3 Fenwick Trees (BIT) & Segment Trees](./module_2/03_fenwick_segment_trees.md)
 
-# Module 3: Semiconductor & Silicon Reality (v0.2)
+# Module 3: Semiconductor Fabrication & Silicon Reality (v0.2)
 
-- [3.1 SRAM, DRAM & HBM: The Silicon Energy Wall](./module_3/01_sram_dram_hbm.md)
-- [3.2 False Sharing, Alignment & Cache Coherency](./module_3/02_false_sharing_cache_coherency.md)
-- [3.3 Branch Prediction, SIMD Lanes & SoA Layout](./module_3/03_branchless_simd_soa.md)
+- [3.1 Crystal Growth & Silicon Wafers (EGS, CZ & FZ)](./module_3/00_crystal_growth.md)
+- [3.2 Wafer Processing: Oxidation, Lithography, Etching & Doping](./module_3/02_wafer_processing.md)
+- [3.3 SRAM, DRAM & HBM: The Silicon Energy Wall](./module_3/01_sram_dram_hbm.md)
+- [3.4 False Sharing, Alignment & Cache Coherency](./module_3/02_false_sharing_cache_coherency.md)
+- [3.5 Branch Prediction, SIMD Lanes & SoA Layout](./module_3/03_branchless_simd_soa.md)
 
 # Module 4: AI Systems Memory & Data Structures (v0.2)
 

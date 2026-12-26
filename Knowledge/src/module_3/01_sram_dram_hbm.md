@@ -1,4 +1,4 @@
-# 3.1 SRAM, DRAM & HBM: The Silicon Energy Wall
+# 3.3 SRAM, DRAM & HBM: The Silicon Energy Wall
 
 > **Core Concept**: Every rule in Modules 0–2—contiguous arrays, struct packing, zero-pointer trees—and every breakthrough in modern AI inference—FlashAttention, KV-cache quantization, batching—exists for **one physical reason in silicon**: moving bits off-chip costs **100×–1,000× more energy and time** than doing arithmetic on them.
 

@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 350" width="100%" role="img" aria-label="Side-by-side cutaway of Czochralski (CZ) crucible crystal pulling vs crucible-free Silicon Float-Zone (FZ) RF induction process">
+  <defs>
+    <marker id="arrCzSky" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#38bdf8"/>
+    </marker>
+    <marker id="arrCzAmber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#f59e0b"/>
+    </marker>
+    <linearGradient id="meltGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f59e0b"/>
+      <stop offset="100%" stop-color="#dc2626"/>
+    </linearGradient>
+    <linearGradient id="ingotGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#1e3a5f"/>
+      <stop offset="50%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#1e3a5f"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="760" height="350" rx="10" fill="#0f172a" stroke="#334155" stroke-width="1.5"/>
+  <text x="24" y="32" fill="#f8fafc" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15" font-weight="700">Electronic-Grade Silicon (EGS) Crystal Growth: Czochralski (CZ) vs. Float-Zone (FZ)</text>
+
+  <!-- LEFT PANEL: Czochralski (CZ) -->
+  <rect x="24" y="48" width="346" height="278" rx="8" fill="#1e293b" stroke="#38bdf8" stroke-width="1.3"/>
+  <text x="197" y="70" text-anchor="middle" fill="#7dd3fc" font-family="ui-monospace, monospace" font-size="12" font-weight="700">A. CZOCHRALSKI (CZ) TECHNIQUE</text>
+
+  <!-- Pull shaft & seed crystal -->
+  <rect x="192" y="84" width="10" height="32" fill="#94a3b8"/>
+  <path d="M 212 108 L 212 86" stroke="#38bdf8" stroke-width="2" fill="none" marker-end="url(#arrCzSky)"/>
+  <text x="220" y="96" fill="#7dd3fc" font-family="ui-monospace, monospace" font-size="10">pull &amp; rotate</text>
+  <text x="220" y="109" fill="#94a3b8" font-family="ui-monospace, monospace" font-size="9">seed crystal</text>
+
+  <!-- Monocrystalline Silicon Boule (neck + shoulder + cylindrical body) -->
+  <polygon points="194,116 200,116 226,144 226,204 168,204 168,144" fill="url(#ingotGrad)" stroke="#7dd3fc" stroke-width="1.5"/>
+  <text x="197" y="176" text-anchor="middle" fill="#0f172a" font-family="ui-monospace, monospace" font-size="10" font-weight="700">Single-Crystal</text>
+  <text x="197" y="190" text-anchor="middle" fill="#0f172a" font-family="ui-monospace, monospace" font-size="10" font-weight="700">Si Boule</text>
+
+  <!-- Quartz Crucible + Molten Si -->
+  <path d="M 116 196 L 116 258 Q 116 278 140 278 L 254 278 Q 278 278 278 258 L 278 196" fill="none" stroke="#cbd5e1" stroke-width="5"/>
+  <path d="M 121 206 L 121 256 Q 121 273 140 273 L 254 273 Q 273 273 273 256 L 273 206 Z" fill="url(#meltGrad)" opacity="0.9"/>
+  <text x="197" y="248" text-anchor="middle" fill="#fffbeb" font-family="ui-monospace, monospace" font-size="11" font-weight="700">Molten EGS (~1425 °C)</text>
+
+  <!-- Graphite heater elements on sides -->
+  <rect x="98" y="204" width="10" height="66" rx="2" fill="#f43f5e"/>
+  <rect x="286" y="204" width="10" height="66" rx="2" fill="#f43f5e"/>
+  <text x="64" y="240" text-anchor="middle" fill="#fda4af" font-family="ui-monospace, monospace" font-size="9">Heater</text>
+  <text x="330" y="226" text-anchor="middle" fill="#cbd5e1" font-family="ui-monospace, monospace" font-size="9">Quartz</text>
+  <text x="330" y="239" text-anchor="middle" fill="#cbd5e1" font-family="ui-monospace, monospace" font-size="9">SiO2</text>
+  <text x="330" y="252" text-anchor="middle" fill="#fbbf24" font-family="ui-monospace, monospace" font-size="9">(adds O)</text>
+
+  <!-- CZ summary footer -->
+  <text x="197" y="298" text-anchor="middle" fill="#e2e8f0" font-family="ui-monospace, monospace" font-size="10">Up to 300 mm wafers · Trace O (internal gettering)</text>
+  <text x="197" y="314" text-anchor="middle" fill="#6ee7b7" font-family="ui-monospace, monospace" font-size="10" font-weight="700">Workhorse for Logic CPUs, GPUs &amp; DRAM</text>
+
+  <!-- RIGHT PANEL: Float-Zone (FZ) -->
+  <rect x="390" y="48" width="346" height="278" rx="8" fill="#1e293b" stroke="#34d399" stroke-width="1.3"/>
+  <text x="563" y="70" text-anchor="middle" fill="#6ee7b7" font-family="ui-monospace, monospace" font-size="12" font-weight="700">B. SILICON FLOAT-ZONE (FZ) PROCESS</text>
+
+  <!-- Top Polycrystalline EGS Feed Rod -->
+  <rect x="535" y="88" width="56" height="72" rx="4" fill="#334155" stroke="#94a3b8" stroke-width="1.5"/>
+  <text x="563" y="119" text-anchor="middle" fill="#e2e8f0" font-family="ui-monospace, monospace" font-size="10" font-weight="700">Poly-Si</text>
+  <text x="563" y="133" text-anchor="middle" fill="#94a3b8" font-family="ui-monospace, monospace" font-size="9">EGS Rod</text>
+
+  <!-- Narrow Molten Zone held by surface tension -->
+  <path d="M 535 160 C 544 172, 544 188, 535 200 L 591 200 C 582 188, 582 172, 591 160 Z" fill="url(#meltGrad)" stroke="#fbbf24" stroke-width="1.2"/>
+  <text x="563" y="184" text-anchor="middle" fill="#fffbeb" font-family="ui-monospace, monospace" font-size="9" font-weight="700">Melt</text>
+
+  <!-- RF Induction Coil Rings -->
+  <g fill="#fbbf24" stroke="#fef08a" stroke-width="1">
+    <circle cx="516" cy="172" r="6"/><circle cx="516" cy="188" r="6"/>
+    <circle cx="610" cy="172" r="6"/><circle cx="610" cy="188" r="6"/>
+  </g>
+  <path d="M 632 194 L 632 162" stroke="#f59e0b" stroke-width="2" fill="none" marker-end="url(#arrCzAmber)"/>
+  <text x="640" y="174" fill="#fbbf24" font-family="ui-monospace, monospace" font-size="10" font-weight="700">RF Coil</text>
+  <text x="640" y="187" fill="#94a3b8" font-family="ui-monospace, monospace" font-size="9">sweeps up</text>
+  <text x="454" y="176" text-anchor="middle" fill="#6ee7b7" font-family="ui-monospace, monospace" font-size="9">No Crucible!</text>
+  <text x="454" y="189" text-anchor="middle" fill="#94a3b8" font-family="ui-monospace, monospace" font-size="9">surface tension</text>
+
+  <!-- Bottom Purified Single-Crystal Ingot + Seed -->
+  <rect x="535" y="200" width="56" height="66" rx="4" fill="url(#ingotGrad)" stroke="#34d399" stroke-width="1.5"/>
+  <text x="563" y="230" text-anchor="middle" fill="#0f172a" font-family="ui-monospace, monospace" font-size="10" font-weight="700">Ultra-Pure</text>
+  <text x="563" y="244" text-anchor="middle" fill="#0f172a" font-family="ui-monospace, monospace" font-size="10" font-weight="700">Mono-Si</text>
+  <rect x="557" y="266" width="12" height="14" fill="#94a3b8"/>
+  <text x="615" y="276" fill="#94a3b8" font-family="ui-monospace, monospace" font-size="9">seed</text>
+
+  <!-- FZ summary footer -->
+  <text x="563" y="298" text-anchor="middle" fill="#e2e8f0" font-family="ui-monospace, monospace" font-size="10">≤200 mm wafers · 100× lower O · Ultra-high resistivity</text>
+  <text x="563" y="314" text-anchor="middle" fill="#fbbf24" font-family="ui-monospace, monospace" font-size="10" font-weight="700">High-Voltage Power, RF &amp; Particle Detectors</text>
+</svg>
