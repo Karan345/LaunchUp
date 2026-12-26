@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 280" width="100%" role="img" aria-label="Five-step semiconductor wafer processing loop: oxidation, EUV photolithography, anisotropic etching, ion implantation, and CMP planarization">
+  <defs>
+    <marker id="arrFabSky" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#38bdf8"/>
+    </marker>
+    <marker id="arrFabAmber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#fbbf24"/>
+    </marker>
+    <marker id="arrFabRose" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#fb7185"/>
+    </marker>
+  </defs>
+
+  <rect width="760" height="280" rx="10" fill="#0f172a" stroke="#334155" stroke-width="1.5"/>
+  <text x="24" y="32" fill="#f8fafc" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15" font-weight="700">The 5-Step Wafer Processing Loop (Repeated 50–100+ Times per Chip)</text>
+
+  <!-- 5 Panels: each 132px wide, gap 14px, starting at x=22 -->
+  <!-- Step 1: Oxidation + Resist -->
+  <rect x="22" y="52" width="132" height="184" rx="7" fill="#1e293b" stroke="#475569" stroke-width="1.2"/>
+  <text x="88" y="72" text-anchor="middle" fill="#7dd3fc" font-family="ui-monospace, monospace" font-size="11" font-weight="700">1. Oxidize</text>
+  <rect x="34" y="132" width="108" height="20" fill="#7c3aed" stroke="#a78bfa"/>
+  <text x="88" y="146" text-anchor="middle" fill="#f5f3ff" font-family="ui-monospace, monospace" font-size="9">Photoresist</text>
+  <rect x="34" y="152" width="108" height="20" fill="#0284c7" stroke="#38bdf8"/>
+  <text x="88" y="166" text-anchor="middle" fill="#f0f9ff" font-family="ui-monospace, monospace" font-size="9">SiO2 Oxide</text>
+  <rect x="34" y="172" width="108" height="44" fill="#334155" stroke="#64748b"/>
+  <text x="88" y="198" text-anchor="middle" fill="#cbd5e1" font-family="ui-monospace, monospace" font-size="10" font-weight="700">Si Wafer</text>
+  <text x="88" y="229" text-anchor="middle" fill="#94a3b8" font-family="ui-monospace, monospace" font-size="9">Grow insulator</text>
+
+  <!-- Step 2: Photolithography -->
+  <rect x="168" y="52" width="132" height="184" rx="7" fill="#1e293b" stroke="#fbbf24" stroke-width="1.2"/>
+  <text x="234" y="72" text-anchor="middle" fill="#fde047" font-family="ui-monospace, monospace" font-size="11" font-weight="700">2. Expose</text>
+  <!-- Photomask -->
+  <rect x="180" y="88" width="32" height="8" fill="#cbd5e1"/>
+  <rect x="256" y="88" width="32" height="8" fill="#cbd5e1"/>
+  <text x="234" y="84" text-anchor="middle" fill="#cbd5e1" font-family="ui-monospace, monospace" font-size="8">Mask</text>
+  <!-- EUV Rays -->
+  <path d="M 224 98 L 224 126" stroke="#fbbf24" stroke-width="1.8" marker-end="url(#arrFabAmber)"/>
+  <path d="M 244 98 L 244 126" stroke="#fbbf24" stroke-width="1.8" marker-end="url(#arrFabAmber)"/>
+  <!-- Developed Resist with opening -->
+  <rect x="180" y="132" width="34" height="20" fill="#7c3aed" stroke="#a78bfa"/>
+  <rect x="254" y="132" width="34" height="20" fill="#7c3aed" stroke="#a78bfa"/>
+  <rect x="180" y="152" width="108" height="20" fill="#0284c7" stroke="#38bdf8"/>
+  <rect x="180" y="172" width="108" height="44" fill="#334155" stroke="#64748b"/>
+  <text x="234" y="198" text-anchor="middle" fill="#cbd5e1" font-family="ui-monospace, monospace" font-size="10" font-weight="700">Si Wafer</text>
+  <text x="234" y="229" text-anchor="middle" fill="#fde047" font-family="ui-monospace, monospace" font-size="9">13.5 nm EUV</text>
+
+  <!-- Step 3: Anisotropic Plasma Etch -->
+  <rect x="314" y="52" width="132" height="184" rx="7" fill="#1e293b" stroke="#38bdf8" stroke-width="1.2"/>
+  <text x="380" y="72" text-anchor="middle" fill="#7dd3fc" font-family="ui-monospace, monospace" font-size="11" font-weight="700">3. Etch</text>
+  <path d="M 370 98 L 370 148" stroke="#38bdf8" stroke-width="1.8" marker-end="url(#arrFabSky)"/>
+  <path d="M 390 98 L 390 148" stroke="#38bdf8" stroke-width="1.8" marker-end="url(#arrFabSky)"/>
+  <text x="380" y="92" text-anchor="middle" fill="#7dd3fc" font-family="ui-monospace, monospace" font-size="8">Plasma RIE</text>
+  <rect x="326" y="132" width="34" height="20" fill="#7c3aed" stroke="#a78bfa"/>
+  <rect x="400" y="132" width="34" height="20" fill="#7c3aed" stroke="#a78bfa"/>
+  <rect x="326" y="152" width="34" height="20" fill="#0284c7" stroke="#38bdf8"/>
+  <rect x="400" y="152" width="34" height="20" fill="#0284c7" stroke="#38bdf8"/>
+  <rect x="326" y="172" width="108" height="44" fill="#334155" stroke="#64748b"/>
+  <text x="380" y="198" text-anchor="middle" fill="#cbd5e1" font-family="ui-monospace, monospace" font-size="10" font-weight="700">Si Wafer</text>
+  <text x="380" y="229" text-anchor="middle" fill="#94a3b8" font-family="ui-monospace, monospace" font-size="9">Vertical trench</text>
+
+  <!-- Step 4: Ion Implantation (Doping) -->
+  <rect x="460" y="52" width="132" height="184" rx="7" fill="#1e293b" stroke="#f43f5e" stroke-width="1.2"/>
+  <text x="526" y="72" text-anchor="middle" fill="#fda4af" font-family="ui-monospace, monospace" font-size="11" font-weight="700">4. Implant</text>
+  <path d="M 516 96 L 516 168" stroke="#fb7185" stroke-width="1.8" marker-end="url(#arrFabRose)"/>
+  <path d="M 536 96 L 536 168" stroke="#fb7185" stroke-width="1.8" marker-end="url(#arrFabRose)"/>
+  <text x="526" y="90" text-anchor="middle" fill="#fda4af" font-family="ui-monospace, monospace" font-size="8">B+ / P+ Ions</text>
+  <rect x="472" y="152" width="34" height="20" fill="#0284c7" stroke="#38bdf8"/>
+  <rect x="546" y="152" width="34" height="20" fill="#0284c7" stroke="#38bdf8"/>
+  <rect x="472" y="172" width="108" height="44" fill="#334155" stroke="#64748b"/>
+  <!-- Doped n+ pocket -->
+  <rect x="506" y="172" width="40" height="24" rx="4" fill="#e11d48" stroke="#fda4af"/>
+  <text x="526" y="188" text-anchor="middle" fill="#fff1f2" font-family="ui-monospace, monospace" font-size="10" font-weight="700">n+ well</text>
+  <text x="526" y="229" text-anchor="middle" fill="#fda4af" font-family="ui-monospace, monospace" font-size="9">Dope &amp; anneal</text>
+
+  <!-- Step 5: Deposit & CMP Planarization -->
+  <rect x="606" y="52" width="132" height="184" rx="7" fill="#1e293b" stroke="#34d399" stroke-width="1.2"/>
+  <text x="672" y="72" text-anchor="middle" fill="#6ee7b7" font-family="ui-monospace, monospace" font-size="11" font-weight="700">5. Fill &amp; CMP</text>
+  <!-- Polished Cu/Metal contact flush with oxide -->
+  <line x1="614" y1="150" x2="730" y2="150" stroke="#34d399" stroke-width="2" stroke-dasharray="4 2"/>
+  <text x="672" y="143" text-anchor="middle" fill="#6ee7b7" font-family="ui-monospace, monospace" font-size="8">CMP Flat Polish</text>
+  <rect x="618" y="152" width="34" height="20" fill="#0284c7" stroke="#38bdf8"/>
+  <rect x="652" y="152" width="40" height="20" fill="#f59e0b" stroke="#fde047"/>
+  <text x="672" y="166" text-anchor="middle" fill="#0f172a" font-family="ui-monospace, monospace" font-size="9" font-weight="700">Metal</text>
+  <rect x="692" y="152" width="34" height="20" fill="#0284c7" stroke="#38bdf8"/>
+  <rect x="618" y="172" width="108" height="44" fill="#334155" stroke="#64748b"/>
+  <rect x="652" y="172" width="40" height="24" rx="4" fill="#e11d48" stroke="#fda4af"/>
+  <text x="672" y="188" text-anchor="middle" fill="#fff1f2" font-family="ui-monospace, monospace" font-size="10" font-weight="700">n+ well</text>
+  <text x="672" y="229" text-anchor="middle" fill="#6ee7b7" font-family="ui-monospace, monospace" font-size="9">Ready for Layer+1</text>
+
+  <!-- Connecting arrows between steps -->
+  <path d="M 154 144 L 166 144" stroke="#38bdf8" stroke-width="2" marker-end="url(#arrFabSky)"/>
+  <path d="M 300 144 L 312 144" stroke="#38bdf8" stroke-width="2" marker-end="url(#arrFabSky)"/>
+  <path d="M 446 144 L 458 144" stroke="#38bdf8" stroke-width="2" marker-end="url(#arrFabSky)"/>
+  <path d="M 592 144 L 604 144" stroke="#38bdf8" stroke-width="2" marker-end="url(#arrFabSky)"/>
+
+  <text x="380" y="264" text-anchor="middle" fill="#94a3b8" font-family="ui-monospace, monospace" font-size="10">FEOL builds billions of FinFET / GAA transistors; BEOL stacks 15+ copper interconnect metal layers above them.</text>
+</svg>
