@@ -1,4 +1,4 @@
-name: Deploy InsilicoAbstract to GitHub Pages
+name: Deploy SilicoAbstract to GitHub Pages
 
 on:
   push:

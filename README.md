@@ -1,6 +1,6 @@
-# InsilicoAbstract
+# SilicoAbstract
 
-[![Deploy InsilicoAbstract to GitHub Pages](https://github.com/Karan345/LaunchUp/actions/workflows/deploy.yml/badge.svg)](https://github.com/Karan345/LaunchUp/actions/workflows/deploy.yml)
+[![Deploy SilicoAbstract to GitHub Pages](https://github.com/Karan345/LaunchUp/actions/workflows/deploy.yml/badge.svg)](https://github.com/Karan345/LaunchUp/actions/workflows/deploy.yml)
 [![Release v0.1](https://img.shields.io/github/v/release/Karan345/LaunchUp?color=0284c7)](https://github.com/Karan345/LaunchUp/releases)
 
 A hardware-first, dual-language (**C++20 / Rust**) systems handbook connecting **Semiconductor Fabrication → Memory-Aware Data Structures → Modern AI Systems**—built with `mdBook v0.5.4` and verified on every push with zero-warning CI compilation.

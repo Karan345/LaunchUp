@@ -1,6 +1,6 @@
 [book]
-title = "InsilicoAbstract"
-description = "InsilicoAbstract — a hardware-first, dual-language (C++20 / Rust) systems handbook bridging Semiconductor Fabrication, Data Structures & Algorithms, and AI Systems."
+title = "SilicoAbstract"
+description = "SilicoAbstract — a hardware-first, dual-language (C++20 / Rust) systems handbook bridging Semiconductor Fabrication, Data Structures & Algorithms, and AI Systems."
 authors = ["KT"]
 language = "en"
 src = "src"

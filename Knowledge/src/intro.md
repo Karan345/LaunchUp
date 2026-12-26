@@ -1,4 +1,4 @@
-# InsilicoAbstract
+# SilicoAbstract
 
 A hardware-first, dual-language (**C++20 / Rust**) systems handbook connecting **Semiconductor Fabrication → Memory-Aware Data Structures → Modern AI Systems** around one guiding question:
 
