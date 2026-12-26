@@ -1,4 +1,4 @@
-name: Deploy DSA Knowledge Hub to GitHub Pages
+name: Deploy SilicoAbstract to GitHub Pages
 
 on:
   push:

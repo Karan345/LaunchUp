@@ -1,16 +1,17 @@
 ---
 name: dsa-sprint-workflow
-description: Specification, dual-language C++/Rust memory-layout standards, v0.2 Silicon-to-AI curriculum, and build/deploy workflow for the DSA Knowledge Hub mdBook hosted in Karan345/LaunchUp.
+description: Specification, Co-Author Mode workflow, dual-language C++/Rust memory-layout standards, v0.2 Silicon-to-AI curriculum, and build/deploy workflow for SilicoAbstract (mdBook hosted in Karan345/LaunchUp).
 ---
-# DSA Knowledge Hub — Workflow & Roadmap (`v0.1` + `v0.2`)
+# SilicoAbstract — Workflow & Roadmap (`v0.1` + `v0.2`)
 
-This repository (`Karan345/LaunchUp`) hosts **DSA Knowledge Hub: Abstract Logic & Memory** under `Knowledge/`, deployed via GitHub Pages (`.github/workflows/deploy.yml`).
+This repository (`Karan345/LaunchUp`) hosts **SilicoAbstract** (Semiconductors → Systems DSA → AI Systems) under `Knowledge/`, deployed via GitHub Pages (`.github/workflows/deploy.yml`).
 
-- **Source specification (Google Drive)**: `DSA_Website / DSA Knowledge Hub — 15-Day Sprint Plan.pdf` (Drive ID: `1jNmc3Oc3GBo-6ju5h2DW76tTlD8JbKlk`)
+- **Source specifications**: `DSA_Website / DSA Knowledge Hub — 15-Day Sprint Plan.pdf` (Drive ID: `1jNmc3Oc3GBo-6ju5h2DW76tTlD8JbKlk`) and attached repo `Karan345/sandboxprof` (`CrystalGrowth.md`, `Traansformers.md`, `DSAStacks.md`, `Queues.md`).
 - **Book root**: `Knowledge/` (`Knowledge/book.toml`, `Knowledge/src/SUMMARY.md`, chapters under `Knowledge/src/`, SVGs under `Knowledge/src/assets/`)
 - **Toolchain & Theme**: `mdBook v0.5.4`, Navy theme, MathJax 2.7.1 enabled, boolean search enabled.
 - **SEO guard**: `Knowledge/theme/head.hbs` keeps `<meta name="robots" content="noindex, nofollow">` active until ~March 27, 2027.
-- **Operating Rule**: One focused commit per chapter/day: **1 core concept + 1 bespoke dark-Navy SVG diagram + 1 C++20/Rust memory comparison**, verified with zero compiler warnings.
+- **Authoring Mode — Co-Author Mode (Active)**: Never draft new chapters unilaterally. Start each chapter by inviting the user's rough notes, mental model, or code attempt first, refine together around their voice, generate/align the dark-Navy SVG diagram, and run a brief 2-question whiteboard check before opening the PR.
+- **Operating Rule**: One focused commit per chapter: **1 core concept + 1 bespoke dark-Navy SVG diagram + 1 C++20/Rust memory or physics model**, verified with zero compiler warnings.
 - **Local Windows constraint**: Never regenerate or alter the user's local `.\mdbook.exe` setup on Windows; `mdbook.exe` is gitignored.
 
 ## Completed `v0.1` (15-Day Sprint — Tagged `v0.1`)
