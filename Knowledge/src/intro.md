@@ -1,6 +1,6 @@
-# DSA Knowledge Hub: Abstract Logic & Memory
+# InsilicoAbstract
 
-A hardware-first, dual-language (**C++20 / Rust**) systems handbook connecting **Semiconductor Physics → Memory-Aware Data Structures → Modern AI Systems** around one guiding question:
+A hardware-first, dual-language (**C++20 / Rust**) systems handbook connecting **Semiconductor Fabrication → Memory-Aware Data Structures → Modern AI Systems** around one guiding question:
 
 > **How far can you push contiguous memory, 64-byte cache lines, and zero-pointer layouts before you ever pay for a pointer—and how does that same silicon memory wall dictate modern AI systems?**
 
